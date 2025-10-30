@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Geek Room: Gamified Classroom Manager",
+  "description": "An adaptive classroom management system that uses gamified elements and AI-driven insights to track student behavior, provide rewards, and enhance engagement.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
